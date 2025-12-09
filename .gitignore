@@ -1,0 +1,4 @@
+TestClient/
+ServerClient/
+.vs
+**/debug/

@@ -1,4 +1,4 @@
-﻿namespace ServerCore;
+﻿namespace AdditionalHelpers;
 
 public class Message
 {

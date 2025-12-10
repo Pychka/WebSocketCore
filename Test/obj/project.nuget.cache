@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "CLUqX7Tq9bY=",
+  "dgSpecHash": "1dG0Pn7Gq2g=",
   "success": true,
-  "projectFilePath": "C:\\Users\\Nimda\\source\\repos\\SpoofServer\\Test\\Test.csproj",
+  "projectFilePath": "C:\\Users\\Nimda\\source\\repos\\SpoofServer\\Test\\TestServer.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\Nimda\\.nuget\\packages\\microsoft.visualstudio.azure.containers.tools.targets\\1.23.0\\microsoft.visualstudio.azure.containers.tools.targets.1.23.0.nupkg.sha512"
   ],

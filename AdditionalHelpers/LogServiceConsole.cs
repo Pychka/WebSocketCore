@@ -14,14 +14,14 @@ public class LogServiceConsole : ILogService
         Print(logType, message);
     }
 
-    private void Print(LogType logType, string message, string? prefix = null)
+    private void Print(LogType logType, string message, string? postfix = null)
     {
         ConsoleColor oldColor = Console.ForegroundColor;
         if (colors.TryGetValue(logType, out ConsoleColor color))
             Console.ForegroundColor = color;
         else
             Console.ForegroundColor = ConsoleColor.Blue;
-        Console.Write($"[{logType}{(prefix is not null ? $" {prefix}" : "")}]");
+        Console.Write($"[{logType}{(postfix is not null ? $" {postfix}" : "")}]");
         Console.ForegroundColor = oldColor;
         Console.WriteLine($": {message}");
     }

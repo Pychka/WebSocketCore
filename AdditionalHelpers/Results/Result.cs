@@ -1,12 +1,12 @@
 ﻿namespace AdditionalHelpers.Results;
 
-public class Result<T> : IResult
+public class Result : IResult
 {
-    public T? Body { get; set; }
+    public string? Body { get; set; }
     public RequestCode RequestCode { get; set; }
     public string EndPoint { get; set; } = null!;
 
-    public Result(RequestCode requestCode, T? body)
+    public Result(RequestCode requestCode, string? body)
     {
         Body = body;
         RequestCode = requestCode;
@@ -14,6 +14,7 @@ public class Result<T> : IResult
 
     public Result(RequestCode requestCode) => 
         RequestCode = requestCode;
+    public Result() { }
 
     public string Serialize()
     {

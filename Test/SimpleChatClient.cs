@@ -1,7 +1,7 @@
 ﻿using System.Net.WebSockets;
 using ServerCore;
 
-namespace Test;
+namespace TestServer;
 
 public class SimpleChatClient(WebSocket webSocket) : Client(webSocket)
 {

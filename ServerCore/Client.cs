@@ -14,26 +14,26 @@ public class Client(WebSocket webSocket)
 
     public ConnectionState State { get; set; }
 
-    public async Task SendAsync(string message)
+    public async Task SendAsync(string message, CancellationToken cancellationToken = default)
     {
         if (WebSocket.State != WebSocketState.Open)
             return;
 
-        var buffer = Encoding.UTF8.GetBytes(message);
-        var segment = new ArraySegment<byte>(buffer);
+        byte[] buffer = Encoding.UTF8.GetBytes(message);
+        ArraySegment<byte> segment = new(buffer);
 
         await WebSocket.SendAsync(
             segment,
             WebSocketMessageType.Text,
             true,
-            CancellationToken.None);
+            cancellationToken);
     }
 
-    public async Task CloseAsync()
+    public async Task CloseAsync(string message, CancellationToken cancellationToken = default)
     {
         await WebSocket.CloseAsync(
             WebSocketCloseStatus.NormalClosure,
-            "Закрыто сервером",
-            CancellationToken.None);
+            message,
+            cancellationToken);
     }
 }

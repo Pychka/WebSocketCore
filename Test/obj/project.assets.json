@@ -139,9 +139,9 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\Nimda\\source\\repos\\SpoofServer\\Test\\Test.csproj",
-      "projectName": "Test",
-      "projectPath": "C:\\Users\\Nimda\\source\\repos\\SpoofServer\\Test\\Test.csproj",
+      "projectUniqueName": "C:\\Users\\Nimda\\source\\repos\\SpoofServer\\Test\\TestServer.csproj",
+      "projectName": "TestServer",
+      "projectPath": "C:\\Users\\Nimda\\source\\repos\\SpoofServer\\Test\\TestServer.csproj",
       "packagesPath": "C:\\Users\\Nimda\\.nuget\\packages\\",
       "outputPath": "C:\\Users\\Nimda\\source\\repos\\SpoofServer\\Test\\obj\\",
       "projectStyle": "PackageReference",

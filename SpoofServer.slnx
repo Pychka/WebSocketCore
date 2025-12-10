@@ -2,6 +2,6 @@
   <Project Path="AdditionalHelpers/AdditionalHelpers.csproj" Id="37c789f1-eeed-4b96-9574-1a37cc53dd45" />
   <Project Path="ServerClient/ServerClient.csproj" Id="1515bfde-eaca-43ea-a74f-bb02820b954c" />
   <Project Path="ServerCore/ServerCore.csproj" Id="0d0ee118-ad33-4d3d-ab05-d2f77ccd49db" />
-  <Project Path="Test/Test.csproj" Id="11454ba9-2a8d-43c5-b0ce-dc20facb1cd8" />
-  <Project Path="TestClient/TestClient.csproj" Id="317d0ea6-acee-4c65-84c5-6a285f453beb" />
+  <Project Path="Test/TestServer.csproj" />
+  <Project Path="TestClient/TestClient.csproj" Id="20ad9673-2a56-4256-9734-95e017fb56b2" />
 </Solution>
